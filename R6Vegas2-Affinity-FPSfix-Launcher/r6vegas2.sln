@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "R6Vegas2Launcher", "R6Vegas2Launcher.csproj", "{FF3E10CB-813D-11F3-D04D-15A06610538E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "R6Vegas2Launcher_Net48", "R6Vegas2Launcher_Net48.csproj", "{3C1B1B08-C392-4F95-4D05-BE27CA995E88}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF3E10CB-813D-11F3-D04D-15A06610538E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF3E10CB-813D-11F3-D04D-15A06610538E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF3E10CB-813D-11F3-D04D-15A06610538E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF3E10CB-813D-11F3-D04D-15A06610538E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C1B1B08-C392-4F95-4D05-BE27CA995E88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C1B1B08-C392-4F95-4D05-BE27CA995E88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C1B1B08-C392-4F95-4D05-BE27CA995E88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C1B1B08-C392-4F95-4D05-BE27CA995E88}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA80C61E-ACD6-4617-BCCA-5F99A16EDC00}
+	EndGlobalSection
+EndGlobal
